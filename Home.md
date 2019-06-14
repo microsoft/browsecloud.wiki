@@ -1,1 +1,1 @@
-Welcome to the browsecloud wiki!
+Welcome to the BrowseCloud wiki!
