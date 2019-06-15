@@ -17,16 +17,7 @@ Here is an example of a visualization of the Windows Engineering Systems survey 
 
 [[File:BrowseCloud workflow - Exploring Visualization.png|none|thumb|993x993px|Exploring Visualization Workflow. Text search does not exist yet. We are working on it.]]
 
-=== '''Easily create a visualization using your custom data.''' ===
-Click on the "+New Visualization" button to upload your data set for visualization. A new row will appear in the table on the home page, and the tool will begin generating your visualization.
-
-When it's done, the "Latest Job Status" column will show "Visualization Ready". Click on the row to go to the visualization.
-
-[[File:BrowseCloud workflow - Create New Visualization.png|none|thumb|
-Create New Visualization Workflow
-|1066x1066px]]
-
-
+<img src="https://i.imgur.com/YmNqkWg.png"/>
 == FAQ ==
 
 ==== Who do I contact for help with BrowseCloud? ====
