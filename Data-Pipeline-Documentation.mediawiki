@@ -140,5 +140,3 @@ Next, we will link to the code.
 '''Dependencies'''
 
 Found in requirements.txt. Installation instructions are found in readme.md
-
-[[Category:Engineering System]]
