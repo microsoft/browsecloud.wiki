@@ -1,0 +1,70 @@
+== '''''[[BrowseCloud Input Examples|<big>Go here to learn how to format your data to make a new visualization in BrowseCloud.</big>]]''''' ==
+{{Template:Listening Framework|AtBrowseCloud=x}}
+== What is BrowseCloud? ==
+At Microsoft, program managers have a hard task of gathering the perspectives of their customers. There's an immense number of digital channels to gather information from customers: survey data, StackOverflow, email, etc. Even for internal tools for the Cosine engineering systems, there are at least 10,000 user feedback documents generated per quarter. It's hard to make sense of it all of this feedback cohesively. 
+
+BrowseCloud is an application that summarizes feedback data via smart word clouds, called counting grids. On a word cloud, the size of the text simply scales with the frequency of the word. Text is scattered randomly on word clouds. In BrowseCloud, we have a word cloud where the position of the word matters. As the user scans along the visualization, themes smoothly transition between each other.
+
+== Web App ==
+Go to http://aka.ms/browsecloud to give our web app a try! It is in open beta.
+
+=== Getting Started ===
+
+[[File:BrowseCloud workflow - Getting Started.png|none|thumb|Getting Started Workflow|920x920px]]
+
+=== '''Explore customer feedback using a visualization on the web.''' ===
+Here is an example of a visualization of the Windows Engineering Systems survey data in second quarter of 2018. You can use it to browse through feedback about writing code, running builds, deploying code, managing work, documenting work, and other processes in Windows.[[File:Bcviz4web.png|frameless|1000x1000px]]
+
+[[File:BrowseCloud workflow - Exploring Visualization.png|none|thumb|993x993px|Exploring Visualization Workflow. Text search does not exist yet. We are working on it.]]
+
+=== '''Easily create a visualization using your custom data.''' ===
+Click on the "+New Visualization" button to upload your data set for visualization. A new row will appear in the table on the home page, and the tool will begin generating your visualization.
+
+When it's done, the "Latest Job Status" column will show "Visualization Ready". Click on the row to go to the visualization.
+
+[[File:BrowseCloud workflow - Create New Visualization.png|none|thumb|
+Create New Visualization Workflow
+|1066x1066px]]
+
+== Product Development Plan ==
+We are rolling out BrowseCloud to explore survey data for the latest ES Quarterly Survey and will continue onboarding new data sets and developing new features.
+
+Here's the product backlog:
+# Navigate to https://microsoft.visualstudio.com/OS/ES%20Customer%20Intelligence/_backlogs?level=Deliverables%20and%20Task%20Groups&showParents=false&_a=backlog.
+# Search under the tag called "Listening".
+# [[File:ListeningTag.png|none|frame]]
+
+Alternatively, use this [https://microsoft.visualstudio.com/OS/ES%20Customer%20Intelligence/_queries?tempQueryId=ed893273-704e-444b-aded-4bc11ca5e7e5 VSTS query.]
+
+== FAQ ==
+
+==== Who do I contact for help with BrowseCloud? ====
+Email chbuja@microsoft.com or jojic@microsoft.com
+
+'''Where is the source code?'''
+
+We are using MSCodeHub.visualstudio.com to store and manage the project's source code! https://mscodehub.visualstudio.com/CountingGridsPy
+
+'''Where is the source code documentation?'''
+* Engine: [[CountingGridsPy]]
+* UI: Does not exist
+'''How do I train a new grid?'''
+
+Use the web application to train a new counting grid.
+
+'''How does it work?'''
+
+In BrowseCloud, we utilize the Bayesian approach to building AI, and our algorithm falls into the family probabilistic inference methods.
+
+We assume that there is some space into which a set of tight distributions is embedded, and that these distributions are then combined using a windowing operation to create a resultant distribution from which the observed bags of words or features are generated. However, we do not assume that the mapping is given a priori. For simplicity, we assume that the space is a discrete grid of counts, but of arbitrary dimension (we experimented with 2- and 3-dimensional grids) and we consider iterative estimation of counts on this grid and the mapping of the data to the overlapping windows on it. Our experiments indicate that the thematic shifts are indeed present in a variety of datasets, and as a result, our model outperforms standard topic mixing (LDA) there. We analyzed a wide variety of data types, including text, images, gene expression and viral peptides, and used the learned counting grids to perform regression or classiﬁcation.
+
+To learn where to map documents to the grid, which is a set of latent variables, we run generalized expectation maximization and update the counts of the words on the grid.
+
+Link to Paper: https://arxiv.org/ftp/arxiv/papers/1202/1202.3752.pdf{{Refreshed:1544565272174}}
+
+[[Category:Engineering System]]
+[[Category:Customer Engagement]]
+{{tag:Engineering System}}
+{{tag:Customer Engagement}}
+{{tag:Feedback}}
+{{tag:Listening Framework}}
