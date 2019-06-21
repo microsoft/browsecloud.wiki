@@ -5,7 +5,7 @@ At Microsoft, program managers have a hard task of gathering the perspectives of
 BrowseCloud is an application that summarizes feedback data via smart word clouds, called counting grids. On a word cloud, the size of the text simply scales with the frequency of the word. Text is scattered randomly on word clouds. In BrowseCloud, we have a word cloud where the position of the word matters. As the user scans along the visualization, themes smoothly transition between each other.
 
 == Web App ==
-Go to http://aka.ms/browsecloud to give our web app a try! It is in open beta.
+Go to https://aka.ms/browsecloud-demo to give our web app a try! You can also download the app to run it locally via the command line, or you can setup the infrastructure needed for the full experience.
 
 === Getting Started ===
 
@@ -20,7 +20,7 @@ Here is an example of a visualization of the Windows Engineering Systems survey 
 == FAQ ==
 
 ==== Who do I contact for help with BrowseCloud? ====
-Email chbuja@microsoft.com or jojic@microsoft.com
+Use the issues tab or email browsecloud-team@microsoft.com
 
 '''Where is the source code?'''
 
@@ -28,7 +28,7 @@ We are using GitHub to store and manage the project's source code! https://githu
 
 '''How do I train a new grid?'''
 
-If you work at Microsoft, use https://browsecloud-client.azurewebsites.net, add your own data, and train on the site. If you do not work at Microsoft, then clone the source code and run dumpCountingGrids.py on your new data.
+If you work at Microsoft, use https://browsecloud-client.azurewebsites.net, add your own data, and train on the site. If you do not work at Microsoft, then clone the source code and run dumpCountingGrids.py on your new data. You can then visualize using the demo angular app. Put your model files in the browsecloud-client/assets/demo directory and run.
 
 '''How does it work?'''
 
