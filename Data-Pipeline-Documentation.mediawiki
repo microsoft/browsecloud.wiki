@@ -26,9 +26,9 @@ git clone https://github.com/microsoft/browsecloud.git
 |''path_to_output_folder'' contains a CSV file called ''inputfile_name'' with the following schema: {alias, title, abstract, responseId, surveyId, link, image} with a header row. This type allows the user to correlate topics with metadata beyond sentiment analysis.
 | 
 
-* *inputfile_name* must reference a csv or a txt file, as shown in the table. 
+* ''inputfile_name'' must reference a csv or a txt file, as shown in the table. 
 * PYTHONPATH environment variable setup to search for the CountingGridsPy module. 
-* <extent_size_of_grid_hyperparameter> and <window_size_of_grid_hyperparameter> are integers such that the former is greater than the latter.  The quotient of the square of <extent_size_of_grid_hyperparameter> and the square of <window_size_of_grid_hyperparameter>is the number of topics the model can carry (i.e the model's capacity). 
+* ''extent_size_of_grid_hyperparameter'' and ''window_size_of_grid_hyperparameter'' are integers such that the former is greater than the latter.  The quotient of the square of ''extent_size_of_grid_hyperparameter'' and the square of ''window_size_of_grid_hyperparameter'' is the number of topics the model can carry (i.e the model's capacity). 
  
 
  '''API:'''
