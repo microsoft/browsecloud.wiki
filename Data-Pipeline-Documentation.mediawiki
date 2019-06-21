@@ -2,9 +2,8 @@
 CountingGridsPy is the machine learning library that supports BrowseCloud.
 CountingGridsPy ships with Python scripts that transform raw text data into the files that the BrowseCloud application consumes. At a high level, these scripts tokenize, clean the tokens, vectorize the tokens, run the learning algorithms, and produce model files.
 
-Clone the code from [https://github.com/microsoft/browsecloud.git here] to get started:<syntaxhighlight lang="bash">
+Clone the code from [https://github.com/microsoft/browsecloud.git here] to get started:
 git clone https://github.com/microsoft/browsecloud.git
-</syntaxhighlight>
 
 == Input ==
 '''Requires:'''
@@ -37,7 +36,5 @@ git clone https://github.com/microsoft/browsecloud.git
 
 
 '''Example:'''
-<syntaxhighlight lang="bash">
  python dumpCountingGrids.py data_folder 24 5 numpyEngine metadataInput channeldump.csv
-</syntaxhighlight>
 
