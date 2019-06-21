@@ -1,4 +1,4 @@
-''Dependencies and Environment Setup''
+
 # Install Python.
 # The pip package manager works.
 # Install Python dependencies from root directory with the following command:
