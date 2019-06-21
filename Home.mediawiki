@@ -32,7 +32,7 @@ If you work at Microsoft, use https://browsecloud-client.azurewebsites.net, add 
 
 '''How does it work?'''
 
-[In BrowseCloud, we utilize the Bayesian approach to building AI, and our algorithm falls into the family of probabilistic inference methods.](https://www.youtube.com/watch?v=B8J4uefCQMc&start=251)
+[In BrowseCloud, we utilize the Bayesian approach to building AI, and our algorithm falls into the family of probabilistic inference methods. https://www.youtube.com/watch?v=B8J4uefCQMc&start=251]
 
 We assume that there is some space into which a set of tight distributions is embedded, and that these distributions are then combined using a windowing operation to create a resultant distribution from which the observed bags of words or features are generated. However, we do not assume that the mapping is given a priori. For simplicity, we assume that the space is a discrete grid of counts, but of arbitrary dimension (we experimented with 2- and 3-dimensional grids) and we consider iterative estimation of counts on this grid and the mapping of the data to the overlapping windows on it. Our experiments indicate that the thematic shifts are indeed present in a variety of datasets, and as a result, our model outperforms standard topic mixing (LDA) there. We analyzed a wide variety of data types, including text, images, gene expression and viral peptides, and used the learned counting grids to perform regression or classiﬁcation.
 
