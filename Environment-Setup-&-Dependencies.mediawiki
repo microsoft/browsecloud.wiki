@@ -5,7 +5,7 @@
  pip install -r requirements.txt
 == Numpy Engine ==      
 
-Add the path to CountingGridsPY to PYTHONPATH environment variable:
+Add the path to CountingGridsPY to the PYTHONPATH environment variable:
 
 For me, it is C:\Users\me\Downloads\CountingGridsPy
 
