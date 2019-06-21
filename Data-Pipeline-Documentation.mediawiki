@@ -38,23 +38,3 @@ Clone the code from [https://github.com/microsoft/browsecloud.git here] to get s
 
 '''Example:'''
  python dumpCountingGrids.py data_folder 24 5 numpyEngine metadataInput channeldump.csv
-
-== Dependency Installation ==
-''Dependencies and Environment Setup''
-# Install Python.
-# The pip package manager works.
-# Install Python dependencies from root directory with the following command:
- <code>pip install -r requirements.txt</code>
-### Numpy Engine'''        
-
-Add the path to CountingGridsPY to PYTHONPATH environment variable:
-
-For me, it is C:\Users\me\Downloads\CountingGridsPy
-
-### Matlab Engine
-''BrowseCloud used to support a Matlab implementation of the learning algorithm from here: https://github.com/njojic/CountingGrids. However, we now solely rely on the numpy implementation.''       
-# Download and install Matlab Runtime 2015b. '''You do not need to pay for Matlab to run this software. You just need the free Matlab runtime.'''
-Get it from the Mathworks website here: <nowiki>https://www.mathworks.com/products/compiler/matlab-runtime.html</nowiki> .
-
-
-
