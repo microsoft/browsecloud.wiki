@@ -1,4 +1,3 @@
-== Dependency Installation ==
 ''Dependencies and Environment Setup''
 # Install Python.
 # The pip package manager works.
