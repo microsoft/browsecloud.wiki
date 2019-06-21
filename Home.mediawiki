@@ -1,5 +1,4 @@
 == '''''[[BrowseCloud Input Examples|<big>Go here to learn how to format your data to make a new visualization in BrowseCloud.</big>]]''''' ==
-{{Template:Listening Framework|AtBrowseCloud=x}}
 == What is BrowseCloud? ==
 At Microsoft, program managers have a hard task of gathering the perspectives of their customers. There's an immense number of digital channels to gather information from customers: survey data, StackOverflow, email, etc. Even for internal tools for the Cosine engineering systems, there are at least 10,000 user feedback documents generated per quarter. It's hard to make sense of it all of this feedback cohesively. 
 
