@@ -3,7 +3,7 @@
 # The pip package manager works.
 # Install Python dependencies from root directory with the following command:
  <code>pip install -r requirements.txt</code>
-### Numpy Engine'''        
+### Numpy Engine       
 
 Add the path to CountingGridsPY to PYTHONPATH environment variable:
 
