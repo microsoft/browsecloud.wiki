@@ -12,6 +12,8 @@ The recommended way to train a BrowseCloud model is with a "simple input" file. 
 # Content - This is the free-form text that you wish to model with BrowseCloud.
 # Link - Please provide a link to metadata.
 
+[https://github.com/microsoft/browsecloud/blob/master/CountingGridsPy/ExampleInputs/MuellerReport.txt Here] is an example.
+
 == Metadata Input ==
 Another input file type is "metadata input". It is a CSV file with three or more columns and ".csv" file extension. Use this file type if you want to understand the relationship between other variables and the documents in the visualization. '''Include a header row and column order does not matter.'''
 
