@@ -14,7 +14,7 @@ git clone https://github.com/microsoft/browsecloud.git
 * ''inputfile_type'' is "simpleInput" or "metadataInput".
 {| class="wikitable"
 |+
-!*inputfile_type*
+!inputfile_type
 !Description
 !Example
 |-
