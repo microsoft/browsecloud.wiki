@@ -33,7 +33,7 @@ git clone https://github.com/microsoft/browsecloud.git
 
 '''API:'''
 
- python .\dumpCountingGrids.py <path_to_output_folder> <extent_size_of_grid_hyperparameter> <window_size_of_grid_hyperparameter> <engine_type> <inputfile_type> <inputfile_name>
+ python .\dumpCountingGrids.py path_to_output_folder extent_size_of_grid_hyperparameter window_size_of_grid_hyperparameter engine_type inputfile_type inputfile_name
 
 
 '''Example:'''
