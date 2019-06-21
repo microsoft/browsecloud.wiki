@@ -30,6 +30,8 @@ git clone https://github.com/microsoft/browsecloud.git
 * *inputfile_name* must reference a csv or a txt file, as shown in the table. 
 * PYTHONPATH environment variable setup to search for the CountingGridsPy module. 
 * <extent_size_of_grid_hyperparameter> and <window_size_of_grid_hyperparameter> are integers such that the former is greater than the latter.  The quotient of the square of <extent_size_of_grid_hyperparameter> and the square of <window_size_of_grid_hyperparameter>is the number of topics the model can carry (i.e the model's capacity). 
+ 
+ '''API:'''
  python .\dumpCountingGrids.py <path_to_output_folder> <extent_size_of_grid_hyperparameter> <window_size_of_grid_hyperparameter> <engine_type> <inputfile_type> <inputfile_name>
 
 '''Example:'''
