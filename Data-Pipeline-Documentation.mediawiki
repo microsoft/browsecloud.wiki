@@ -10,8 +10,8 @@ git clone https://github.com/microsoft/browsecloud.git
 * Python 3.6.7+ (You can get it from www.python.org)
 * Your shell is in the  [https://github.com/microsoft/browsecloud/tree/master/CountingGridsPy/EngineToBrowseCloudPipeline EngineToBrowseCloudPipeline directory].
 * Dependencies installed as shown below in the dependencies section.
-* *engine_type* is "numpyEngine".
-* *inputfile_type* is "simpleInput" or "metadataInput".
+* ''engine_type'' is "numpyEngine".
+* ''inputfile_type'' is "simpleInput" or "metadataInput".
 {| class="wikitable"
 |+
 !*inputfile_type*
