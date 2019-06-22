@@ -15,6 +15,7 @@ Go to https://aka.ms/browsecloud-demo to give our web app a try! You can also do
 <img src="https://i.imgur.com/YmNqkWg.png"/>
 
 === Uploading New Data Set ===
+Uploading a new data set is only supported by the [https://browsecloud-client.azurewebsites.net/ internal version of BrowseCloud at Microsoft] for now.
 
 ''Getting Started Workflow''
 <img src="https://github.com/microsoft/browsecloud/blob/master/Images/BrowseCloud%20workflow%20-%20Getting%20Started.png?raw=true" />
