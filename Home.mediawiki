@@ -21,15 +21,17 @@ Go to https://aka.ms/browsecloud-demo to give our web app a try! You can also do
 ==== Who do I contact for help with BrowseCloud? ====
 Use the issues tab or email browsecloud-team@microsoft.com
 
-'''Where is the source code?'''
+==== How do I format my "input file"/"training data"? ====
+
+==== Where is the source code ====
 
 We are using GitHub to store and manage the project's source code! https://github.com/microsoft/browsecloud/
 
-'''How do I train a new grid?'''
+==== How do I train a new model? ====
 
 If you work at Microsoft, use https://browsecloud-client.azurewebsites.net, add your own data, and train on the site. If you do not work at Microsoft, then clone the source code and run dumpCountingGrids.py on your new data. You can then visualize using the demo angular app. Put your model files in the browsecloud-client/assets/demo directory and run.
 
-'''How does it work?'''
+==== How does the system work? ====
 
 [https://www.youtube.com/watch?v=B8J4uefCQMc&start=251 In BrowseCloud, we utilize the Bayesian approach to building AI, and our algorithm falls into the family of probabilistic inference methods.]
 
