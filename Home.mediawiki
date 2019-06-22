@@ -1,5 +1,3 @@
-== '''''[[BrowseCloud Input Examples|<big>Go here to learn how to format your data to make a new visualization in BrowseCloud.</big>]]''''' ==
-
 <img src="https://github.com/microsoft/browsecloud/blob/master/browsecloud-screenshot.png?raw=true" />
 
 == What is BrowseCloud? ==
