@@ -14,7 +14,6 @@ Go to https://aka.ms/browsecloud-demo to give our web app a try! You can also do
 === '''Explore customer feedback using a visualization on the web.''' ===
 Here is an example of a visualization of the Windows Engineering Systems survey data in second quarter of 2018. You can use it to browse through feedback about writing code, running builds, deploying code, managing work, documenting work, and other processes in Windows.[[File:Bcviz4web.png|frameless|1000x1000px]]
 
-[[File:BrowseCloud workflow - Exploring Visualization.png|none|thumb|993x993px|Exploring Visualization Workflow. Text search does not exist yet. We are working on it.]]
 
 <img src="https://i.imgur.com/YmNqkWg.png"/>
 == FAQ ==
