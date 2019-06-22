@@ -23,7 +23,7 @@ Use the issues tab or email browsecloud-team@microsoft.com
 
 ==== How do I format my "input file"/"training data"? ====
 
-==== Where is the source code ====
+==== Where is the source code? ====
 
 We are using GitHub to store and manage the project's source code! https://github.com/microsoft/browsecloud/
 
