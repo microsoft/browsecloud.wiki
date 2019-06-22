@@ -1,4 +1,4 @@
-<img src="https://github.com/microsoft/browsecloud/blob/master/browsecloud-screenshot.png?raw=true" />
+<img src="https://github.com/microsoft/browsecloud/blob/master/Images/browsecloud-screenshot.png?raw=true" />
 
 == What is BrowseCloud? ==
 It's a laborious task to collect and synthesize the perspectives of customers. There's an immense number of digital channels to gather information from customers: survey data, StackOverflow, Reddit, email, etc. Even for internal tools teams at Microsoft, there are at least 10,000 user feedback documents generated per quarter.
@@ -8,14 +8,19 @@ To help solve this problem, BrowseCloud is an application that summarizes feedba
 == Web App ==
 Go to https://aka.ms/browsecloud-demo to give our web app a try! You can also download the app to run it locally via the command line, or you can setup the infrastructure needed for the full experience.
 
-=== Getting Started ===
 
-[[File:BrowseCloud workflow - Getting Started.png|none|thumb|Getting Started Workflow|920x920px]]
+=== Explore customer feedback using a visualization on the web. ===
 
-=== '''Explore customer feedback using a visualization on the web.''' ===
-
-
+''Explore Workflow''
 <img src="https://i.imgur.com/YmNqkWg.png"/>
+
+=== Uploading New Data Set ===
+
+''Getting Started Workflow''
+<img src="https://github.com/microsoft/browsecloud/blob/master/Images/BrowseCloud%20workflow%20-%20Getting%20Started.png?raw=true" />
+
+''Upload Workflow''
+<img src="https://github.com/microsoft/browsecloud/blob/master/Images/BrowseCloud%20workflow%20-%20Create%20New%20Visualization.png?raw=true" />
 == FAQ ==
 
 ==== Who do I contact for help with BrowseCloud? ====
