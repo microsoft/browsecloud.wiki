@@ -1,6 +1,6 @@
 There are two BrowseCloud file types: Simple Input and Metadata Input.
 
-[https://browsecloud-client.azurewebsites.net/ For the site accessible by Microsoft employees], the maximum file size is 20,000 lines, and the minimum file size is 1,000 lines. The takes longer to run depending on the number of lines and the number of unique words in the data set.
+[https://browsecloud-client.azurewebsites.net/ For the site accessible by Microsoft employees], the maximum file size is 20,000 lines, and the minimum file size is 1,000 lines. The system takes longer to run depending on the number of lines and the number of unique words in the data set.
 
 If you have no title or link, leave them blank.
 
