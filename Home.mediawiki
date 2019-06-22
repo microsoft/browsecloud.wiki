@@ -31,7 +31,7 @@ We are using GitHub to store and manage the project's source code! https://githu
 
 If you work at Microsoft, use https://browsecloud-client.azurewebsites.net, add your own data, and train on the site. If you do not work at Microsoft, then clone the source code and run dumpCountingGrids.py on your new data. You can then visualize using the demo angular app. Put your model files in the browsecloud-client/assets/demo directory and run.
 
-==== How does the system work? ====
+==== What is the underlying algorithm? ====
 
 [https://www.youtube.com/watch?v=B8J4uefCQMc&start=251 In BrowseCloud, we utilize the Bayesian approach to building AI, and our algorithm falls into the family of probabilistic inference methods.]
 
