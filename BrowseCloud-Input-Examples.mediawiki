@@ -2,7 +2,6 @@ There are two BrowseCloud file types: Simple Input and Metadata Input.
 
 [https://browsecloud-client.azurewebsites.net/ For the site accessible by Microsoft employees], the maximum file size is 20,000 lines, and the minimum file size is 1,000 lines. The system takes longer to run depending on the number of lines and the number of unique words in the data set.
 
-If you have no title or link, leave them blank.
 
 == Simple Input ==
 The recommended way to train a BrowseCloud model is with a "simple input" file. It is a tab-delimited file with three columns and ".txt" file extension. You can get this easily by exporting from Excel. '''Do not include a header and column order matters.'''
@@ -25,3 +24,6 @@ Types of metadata that we can plot:
 # Categorical Data with two categories (e.g. "hotdog" vs. "not hotdog")
 # Ordinal Data expressed in numeric form (e.g. 3-level Likert-scale data where ["Dissatisfied","Neutral","Satisfied"] => [1,2,3])
 # Numerical data
+
+== All == 
+If you have no title or link, leave them blank.
