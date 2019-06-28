@@ -1,5 +1,8 @@
-# Make sure you have cloned the repository.
+== Get the Code ==
+Make sure you have cloned the repository.
  git clone https://github.com/microsoft/browsecloud.git
+
+== Get Library Working ==
 # Install Python.
 # Make sure the pip package manager works by running <code>python -m pip</code>.
 # Install Python dependencies from root directory with the following command:
