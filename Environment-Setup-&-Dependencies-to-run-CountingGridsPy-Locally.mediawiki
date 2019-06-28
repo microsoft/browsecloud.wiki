@@ -1,5 +1,4 @@
 == Get the Code ==
-Make sure you have cloned the repository.
  git clone https://github.com/microsoft/browsecloud.git
 
 == Get Library Working ==
